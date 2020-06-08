@@ -21,6 +21,16 @@ When you develop any packages, it is a good idea to develop it as modules. For e
 
 `com.mycompany.neem.hr`  
 
+In *SO Platform*, you typically write 2 categories of classes viz. **Data Classes**, **Logic Classes**. **Data Classes** are classes to represent **data** of your application. **Logic Classes** can be further divided into 3 categories: **(1) UI (User interaction) Classes, (2) Reporting Classes, (3) Processing Classes**. However, a **Logic Class** could be a mix too. For example, a **Reporting Logic** may require some **UI**. Anyway, **Data Classes** will not get mixed up with **Logic Classes**.  
 
+In a module, all **Data Classes** will use the package name of the module itself and all **Logic Classes** will use the package name of the module plus the word *"logic"*. So, in our ***hr*** module, all **Data Classes** will go under:  
 
+`com.mycompany.neem.hr`  
 
+and all **Logic Classes** will go under:  
+
+`com.mycompany.neem.hr.logic`  
+
+It is important that you follow this naming convention in your code because certain features of the *SO Platform* will not be available if you don't follow this naming pattern.
+
+ 
