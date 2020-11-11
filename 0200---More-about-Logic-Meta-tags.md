@@ -4,7 +4,7 @@ We briefly covered "meta-tags" in a previous section [Logic Meta-tags](https://g
 
 ### Classes behind Meta-tags
 
-There is a platform class behind each meta-tag. So, when you specify a meta-tag as the Class Name in the *Logic Editor* (or *Menu Editor*), the class behind that meta-tag is used as the **Logic** to execute (in all cases, the fully-qualified name of the **Data Class** as passed as a parameter).
+There is a platform class behind each meta-tag. So, when you specify a meta-tag as the Class Name in the *Logic Editor* (or *Menu Editor*), the class behind that meta-tag is used as the **Logic** to execute (in all cases, the fully-qualified name of the **Data Class** is passed as a parameter).
 
 Meta-tag | Platform Class Used behind the Scene | Description  
 ---|---|---
