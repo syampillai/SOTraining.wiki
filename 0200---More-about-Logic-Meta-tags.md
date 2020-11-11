@@ -26,6 +26,8 @@ You can see that names of all the platform classes follow the pattern `com.store
 
 If you want to customize any of these platform classes when used with specific **Data Classes**, all you need to do is to extend the classes but make sure that you follow a naming convention explained here: If you want the platform to use your customized class for data entry for your **Data Class** `com.mycompany.neem.hr.TelephoneDirectory` instead of the platform class `com.storedobject.ui.ObjectEditor`, you should name your class as `com.mycompany.neem.hr.logic.TelephoneDirectoryEditor`. Please note that the package fragment `.logic.` is added after the package name of the **Data Class** and the `XXX` part of the `com.storedobject.ui.ObjectXXX` is appended to the name.
 
-Also, when you want to use the customized versions of these classes somewhere in your code (maybe, in other logic of yours), instead of hard-coding `new com.mycompany.neem.hr.logic.TelephoneDirectoryEditor(...)`, you can use the `static` method `ObjectEditor.create(...)` to create the instance.
+### Using Your Customized Classes Elsewhere 
+
+When you want to use the customized versions of these classes somewhere in your code (maybe, in other logic of yours), instead of hard-coding `new com.mycompany.neem.hr.logic.TelephoneDirectoryEditor(...)`, you can use the `static` method `ObjectEditor.create(...)` to create the instance. But, why is it needed? In some other logic, you or someone else may want to "edit" a `TelephoneDirecotory` instance and they may not be aware of the availability of the `com.mycompany.neem.hr.logic.TelephoneDirectoryEditor` class (or this class could be developed at a later date due to some specific changes in the business requirements). So, by not hard-coding this customized class name and by using the `static` method `ObjectEditor.create(...)`, you or your colleagues are making the code future-proof.
 
 
