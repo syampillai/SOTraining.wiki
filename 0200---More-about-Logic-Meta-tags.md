@@ -1,0 +1,21 @@
+### Recap
+We briefly covered "meta-tags" in [Logic Meta-tags](https://github.com/syampillai/SOTraining/wiki/0100.-Logic-Meta-tags). You may have noticed that most "meta-tags" are used for specifying **UI Logic**.
+
+### Classes behind Meta-tags
+
+There is a platform class behind each meta-tag. So, when you specify a meta-tag as the Class Name in the *Logic Editor* (or *Menu Editor*), the class behind that meta-tag is used as the **Logic** to execute.
+
+Meta-tag | Platform Class Used behind the Scene | Description  
+---|---|---
+E:|[`com.storedobject.ui.ObjectEditor`](https://storedobject.com/api/com/storedobject/ui/ObjectEditor.html)|Data entry screen - edit entry by entry
+B:|[`com.storedobject.ui.ObjectBrowser`](https://storedobject.com/api/com/storedobject/ui/ObjectBrowser.html)|Data browser grid - editing and viewing possible
+BE:|[`com.storedobject.ui.ObjectBrowserEditor`](https://storedobject.com/api/com/storedobject/ui/ObjectBrowserEditor.html)|Data browser grid and editor, split-view
+BV:|[`com.storedobject.ui.ObjectBrowserViewer`](https://storedobject.com/api/com/storedobject/ui/ObjectBrowserViewer.html)|Data browser grid and viewer, split-view
+F:|[`com.storedobject.ui.ObjectForestBrowser`](https://storedobject.com/api/com/storedobject/ui/ObjectForestBrowser.html)|Forest (master and its links) editor - (obsolete, use "FE" instead)
+FE:|[`com.storedobject.ui.ObjectForestEditor`](https://storedobject.com/api/com/storedobject/ui/ObjectForestEditor.html)|Forest (master and its links) editor, split-view
+FV:|[`com.storedobject.ui.ObjectForestViewer`](https://storedobject.com/api/com/storedobject/ui/ObjectForestViewer.html)|Forest (master and its links) viewer, split-view
+T:|[`com.storedobject.ui.ObjectTree`](https://storedobject.com/api/com/storedobject/ui/ObjectTree.html)|Tree-style<sup>1</sup> data editor
+TE:|[`com.storedobject.ui.ObjectTreeEditor`](https://storedobject.com/api/com/storedobject/ui/ObjectTreeEditor.html)|Tree-style data editor, split-view
+TV:|[`com.storedobject.ui.ObjectTreeViewer`](https://storedobject.com/api/com/storedobject/ui/ObjectTreeViewer.html)|Tree-style data viewer, split-view
+R:|[`com.storedobject.ui.ObjectReport`](https://storedobject.com/api/com/storedobject/ui/ObjectReport.html)|Simple report
+
