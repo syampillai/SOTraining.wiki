@@ -83,7 +83,7 @@ public class PersonEditor extends ObjectEditor<Person> {
 ```
 It is important to note that all the constructors are overridden and redundant "class" parameter is eliminated.
 
-Anyway, please don't forget that you may customize these classes, without following the naming conventions detailed above for other purposes. But, if you do follow the naming conventions, you need to remember that you are doing a system-wide replacement of its equivalent platform class.
+Anyway, please don't forget that you may customize these classes, without following the naming conventions detailed above for other purposes. (Please see the [EXAMPLES](https://storedobject.com/examples) for more sample code). But, if you do follow the naming conventions, you need to remember that you are doing a system-wide replacement of its equivalent platform class.
 
 ### Using Your Customized Classes Elsewhere 
 
