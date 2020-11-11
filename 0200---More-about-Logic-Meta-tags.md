@@ -24,7 +24,66 @@ You can see that names of all the platform classes follow the pattern `com.store
 
 ### Customizing the Platform Classes
 
-If you want to customize any of these platform classes when used with specific **Data Classes**, all you need to do is to extend the classes but make sure that you follow a naming convention explained here: If you want the platform to use your customized class for data entry for your **Data Class** `com.mycompany.neem.hr.TelephoneDirectory` instead of the platform class `com.storedobject.ui.ObjectEditor`, you should name your class as `com.mycompany.neem.hr.logic.TelephoneDirectoryEditor`. Please note that the package fragment `.logic.` is added after the package name of the **Data Class** and the `XXX` part of the `com.storedobject.ui.ObjectXXX` is appended to the name.
+If you want to customize any of these platform classes when used with specific **Data Classes**, all you need to do is to extend the classes but make sure that you follow a naming convention as explained below:
+
+> If you want the platform to use your customized class for data entry for your **Data Class**  
+`com.mycompany.neem.hr.TelephoneDirectory`  
+instead of the platform class  
+`com.storedobject.ui.ObjectEditor`,  
+you should name your class as  
+`com.mycompany.neem.hr.logic.TelephoneDirectoryEditor`.
+
+Please note that the package fragment `.logic.` is added after the package name of the **Data Class** and the `XXX` part of the `com.storedobject.ui.ObjectXXX` is appended to the name.
+
+However, if you want to customize the classes for any of the platform **Data Classes**, the following naming convention should be followed:
+ 
+> If you want the platform to use your customized class for data entry for the platform **Data Class**  
+`com.storedobject.core.Person`,  
+you should name your class as  
+`com.mycompany.neem.logic.PersonEditor`.
+
+#### Example
+
+In this example, we are going to exclude "Date of Brith" field of `com.storedobject.core.Person` in the "data entry" screen.
+
+```java
+package com.mycompany.neem.logic;
+
+import com.storedobject.core.Person;
+import com.storedobject.ui.ObjectEditor;
+
+public class PersonEditor extends ObjectEditor<Person> {
+
+    private static final String DOB = "DateOfBirth";
+
+    public PersonEditor() {
+        super(Person.class);
+    }
+
+    public PersonEditor(int actions) {
+        super(Person.class, actions);
+    }
+
+    public PersonEditor(int actions, String caption) {
+        super(Person.class, actions, caption);
+    }
+
+    public PersonEditor(String className) throws Exception {
+        super(className);
+    }
+
+    @Override
+    protected boolean includeField(String fieldName) {
+        if(DOB.equals(fieldName)) {
+            return false;
+        }
+        return super.includeField(fieldName);
+    }
+}
+```
+It is important to note that all the constructors are overridden and redundant "class" parameter is eliminated.
+
+Anyway, please don't forget that you may customize these classes, without following the naming conventions detailed above for other purposes. But, if you do follow the naming conventions, you need to remember that you are doing a system-wide replacement of its equivalent platform class.
 
 ### Using Your Customized Classes Elsewhere 
 
