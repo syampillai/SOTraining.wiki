@@ -1,5 +1,6 @@
 ### Recap
-We briefly covered "meta-tags" in [Logic Meta-tags](https://github.com/syampillai/SOTraining/wiki/0100.-Logic-Meta-tags). You may have noticed that most "meta-tags" are used for specifying **UI Logic**.
+
+We briefly covered "meta-tags" in a previous section [Logic Meta-tags](https://github.com/syampillai/SOTraining/wiki/0100.-Logic-Meta-tags). You may have noticed that most "meta-tags" are used for specifying **UI Logic**.
 
 ### Classes behind Meta-tags
 
@@ -14,8 +15,15 @@ BV:|[`com.storedobject.ui.ObjectBrowserViewer`](https://storedobject.com/api/com
 F:|[`com.storedobject.ui.ObjectForestBrowser`](https://storedobject.com/api/com/storedobject/ui/ObjectForestBrowser.html)|Forest (master and its links) editor - (obsolete, use "FE" instead)
 FE:|[`com.storedobject.ui.ObjectForestEditor`](https://storedobject.com/api/com/storedobject/ui/ObjectForestEditor.html)|Forest (master and its links) editor, split-view
 FV:|[`com.storedobject.ui.ObjectForestViewer`](https://storedobject.com/api/com/storedobject/ui/ObjectForestViewer.html)|Forest (master and its links) viewer, split-view
-T:|[`com.storedobject.ui.ObjectTree`](https://storedobject.com/api/com/storedobject/ui/ObjectTree.html)|Tree-style<sup>1</sup> data editor
+T:|[`com.storedobject.ui.ObjectTree`](https://storedobject.com/api/com/storedobject/ui/ObjectTree.html)|Tree-style data editor
 TE:|[`com.storedobject.ui.ObjectTreeEditor`](https://storedobject.com/api/com/storedobject/ui/ObjectTreeEditor.html)|Tree-style data editor, split-view
 TV:|[`com.storedobject.ui.ObjectTreeViewer`](https://storedobject.com/api/com/storedobject/ui/ObjectTreeViewer.html)|Tree-style data viewer, split-view
 R:|[`com.storedobject.ui.ObjectReport`](https://storedobject.com/api/com/storedobject/ui/ObjectReport.html)|Simple report
+
+You can see that names of all the platform classes follow the pattern `com.storedobject.ui.ObjectXXX` where `XXX` is `Editor`, `BrowserViewer`, `Tree` etc.
+
+If you want to customize any of these platform classes when used with specific **Data Classes**, all you need to do is to extend the classes but make sure that you follow a naming convention explained here: If you want the platform to use your customized class for data entry for your **Data Class** `com.mycompany.neem.hr.TelephoneDirectory` instead of the platform class `com.storedobject.ui.ObjectEditor`, you should name your class as `com.mycompany.neem.hr.logic.TelephoneDirectoryEditor`. Please note that the package fragment `.logic.` is added after the package name of the **Data Class** and the `XXX` part of the `com.storedobject.ui.ObjectXXX` is appended to the name.
+
+Also, when you want to use the customized versions of these classes somewhere in your code (maybe, in other logic of yours), instead of hard-coding `new com.mycompany.neem.hr.logic.TelephoneDirectoryEditor(...)`, you can use the `static` method `ObjectEditor.create(...)` to create the instance.
+
 
