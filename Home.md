@@ -13,6 +13,6 @@ Very basic concepts only.
 #### (4) IDE
 IntelliJ IDEA (Community edition will do).
 #### (5) Linux
-This should be the OS on your development machine (desktop/laptop). Ubuntu will do (Recent version is 20.04).
+This should be the OS on your development machine (desktop/laptop). Ubuntu will do (Version is 20.04 onwards).
 ### Getting ready
 Please start reading the wiki pages: [Start](https://github.com/syampillai/SOTraining/wiki/0001.-Before-You-Start)  
