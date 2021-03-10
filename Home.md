@@ -5,13 +5,13 @@ A bunch of pages are available here and each page is given a number that indicat
 Only core Java.
 Knowledge of functional programming in Java (lambdas) expected.
 **No** Java GUI experience (such as swing or AWT classes) required.
-**No** knowledge of specialized areas in Java (such as familiarity with Java EE, Java ME versions, JDBC, Spring & related technologies, hybernate and so on...) required.
+**No** knowledge of specialized areas in Java (such as familiarity with Java EE, Java ME versions, JDBC, Spring & related technologies, Hibernate and so on...) required.
 #### (2) Vaadin
 It will be added advantage if you are familiar with Vaadin https://vaadin.com/. Vaadin is used to build the UI in SO Platform but don't worry if you are not familiar with it yet.
 #### (3) SQL
 Very basic concepts only.
 #### (4) IDE
-IntelliJ IDEA (Community edition will do).
+IntelliJ IDEA (Community edition will do). Please make sure that you have the most recent version.
 #### (5) Linux
 This should be the OS on your development machine (desktop/laptop). Ubuntu will do (Version is 20.04 onwards).
 ### Getting ready
