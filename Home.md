@@ -1,4 +1,4 @@
-A bunch of pages are available here and each page is given a number that indicates the order in which the page should be read to get a better feel of the flow.
+A bunch of pages are available here and each page is given a 4-digits number that indicates the order in which the page should be read to get a better feel of the flow.
 
 ### Expected background knowledge
 #### (1) Java
