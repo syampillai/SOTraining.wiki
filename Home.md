@@ -10,7 +10,7 @@ Knowledge of functional programming in Java (lambdas) expected.
 ##### Note
 Please make sure that you have a real passion for programming. Others are not expected here.
 #### (2) Vaadin
-It will be added advantage if you are familiar with Vaadin https://vaadin.com/. Vaadin is used to build the UI in SO Platform but don't worry if you are not familiar with it yet.
+It will be an added advantage if you are familiar with Vaadin https://vaadin.com/. Vaadin is used to build the UI in SO Platform but don't worry if you are not familiar with it yet.
 #### (3) SQL
 Very basic concepts only.
 #### (4) IDE
