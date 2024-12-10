@@ -17,7 +17,7 @@ There are myriad advantages of using SO Platform for application development.
 * All changes to the data are automatically traceable. No need for developers to maintain any history tracking logic.
 * All data changes have detailed audit trails.
 * All code changed have detailed audit trails and version control.
-* No limitation like other Low-Code systems where addition of new features are not easy.
+* No limitation like other Low-Code systems where addition of new features are not that easy.
 * Capabilities such as IoT, AI etc. are supported as part of the platform.
 ## Training Documents  
 A bunch of pages are available here and each page is given a 4-digits number that indicates the order in which the page should be read to get a better feel of the flow.
