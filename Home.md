@@ -6,7 +6,7 @@ a Low-Code platform with developer-friendly features for RAD (Rapid Application 
 ### Application Architecture
 SO Platform does not force you to develop monolithic applications. Each *"logic class"* is sort of an independent piece of code and that code will be loaded from the database only if required by a specific service. The code for the *logic* is cached at the services layer but it still has the version checking capability to take care of new versions of the *logic* deployed afterwards. This eliminates the usual problems faced by logic distribution in CI/CD pipelines of DevOps systems. However, those who want to follow the usual CI/CD pipelines, it is not a problem at all because SO Platform follows the standard class-loading process before trying to retrieve the logic from the database.  
 
-If you want to follow all the principles of Microservices architecture, [*Connector Logic*](https://github.com/syampillai/SOTraining/wiki/0150.-More-about-Logic-Classes#connector-logic) may be used.
+Each individual *logic* can act as a microservice by itself because it can be independently developed and deployed. Usually, a bunch of *logic* are put together to define a specific service if the service is more complex. If you want to follow all the principles of Microservices architecture, [*Connector Logic*](https://github.com/syampillai/SOTraining/wiki/0150.-More-about-Logic-Classes#connector-logic) may be used.
 ### Advantages
 ## Training Documents  
 A bunch of pages are available here and each page is given a 4-digits number that indicates the order in which the page should be read to get a better feel of the flow.
