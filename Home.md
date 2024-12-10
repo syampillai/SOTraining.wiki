@@ -25,7 +25,7 @@ There are myriad advantages of using SO Platform for application development.
 * Capable of supporting XML, JSON and other data structures and their derivatives and/or related technologies such as SOAP, WebSockets, REST etc.
 * Capabilities such as IoT, AI etc. are available as part of the platform. For IoT, protocols such as MQTT, BACnet, M-Bus, and Modbus are supported.
 * Easy integration with 3rd party systems.
-## Training Documents  
+## Training Details  
 A bunch of pages are available here and each page is given a 4-digits number that indicates the order in which the page should be read to get a better feel of the flow.
 
 ### Expected background knowledge
