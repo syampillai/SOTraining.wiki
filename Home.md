@@ -7,7 +7,18 @@ a Low-Code platform with developer-friendly features for RAD (Rapid Application 
 SO Platform does not force you to develop monolithic applications. Each *"logic class"* is sort of an independent piece of code and that code will be loaded from the database only if required by a specific service. The code for the *logic* is cached at the services layer but it still has the version checking capability to take care of new versions of the *logic* deployed afterwards. This eliminates the usual problems faced by logic distribution in CI/CD pipelines of DevOps systems. However, those who want to follow the usual CI/CD pipelines, it is not a problem at all because SO Platform follows the standard class-loading process before trying to retrieve the logic from the database.  
 
 Each individual *logic* can act as a microservice by itself because it can be independently developed and deployed. Usually, a bunch of *logic* are put together to define a specific service if the service is more complex. If you want to follow all the principles of Microservices architecture, [*Connector Logic*](https://github.com/syampillai/SOTraining/wiki/0150.-More-about-Logic-Classes#connector-logic) may be used.
-### Advantages
+### Advantages  
+There are myriad advantages of using SO Platform for application development.
+* RAD (Rapid Application Development) - The experience so far is great. There are quite complex applications developed using SO Platform with small development teams. These applications are developed for a variety of domains and are running successfully in production environments.  
+* Simplified database design - The built-in tools support easy definition of *data classes* that in turns maintains the respective table structures automatically.
+* A very rich set of data types are available beyond the standard data types provided in the database.
+* Automatic version control - Each logic has its own versioning mechanism. Developers can see the full history of version changes and they have the option to roll back to any of the previous versions.
+* Easy built-in deployment pipeline.
+* All changes to the data are automatically traceable. No need for developers to maintain any history tracking logic.
+* All data changes have detailed audit trails.
+* All code changed have detailed audit trails and version control.
+* No limitation like other Low-Code systems where addition of new features are not easy.
+* Features such as IoT, AI etc. are supported as part of the platform.
 ## Training Documents  
 A bunch of pages are available here and each page is given a 4-digits number that indicates the order in which the page should be read to get a better feel of the flow.
 
