@@ -18,6 +18,7 @@ There are myriad advantages of using SO Platform for application development.
 * All data changes have detailed audit trails.
 * All code changed have detailed audit trails and version control.
 * No limitations like other Low-Code systems where addition of new features are not that easy.
+* Built-in support for bar codes including QR codes.
 * Capabilities such as IoT, AI etc. are supported as part of the platform.
 * Easy integration with 3rd party systems.
 ## Training Documents  
