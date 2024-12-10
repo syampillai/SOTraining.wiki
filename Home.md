@@ -31,7 +31,7 @@ A bunch of pages are available here and each page is given a 4-digits number tha
 ### Expected background knowledge
 #### (1) Java
 Only core Java.  
-Knowledge of functional programming in Java (lambdas) expected.  
+Knowledge of functional programming in Java (lambdas) is expected.  
 **No** Java GUI experience (such as swing or AWT classes) is required.  
 **No** knowledge of specialized areas in Java (such as familiarity with Java EE, Java ME versions, JDBC, Spring & related technologies, Hibernate and so on...) is required.  
 
