@@ -20,7 +20,8 @@ There are myriad advantages of using SO Platform for application development.
 * No limitations like other Low-Code systems where addition of new features are not that easy.
 * Built-in support for bar codes including QR codes.
 * Built-in support for charting capabilities.
-* Capable of supporting XML, JSON and other data structures and their derivatives and/or related technologies such as SOAP, WebSockets etc.
+* Extensive reporting capabilities to produce amy type of output such as PDF, Excel, XML and other formats. Also, supports template-based reporting for creating complex output styles.
+* Capable of supporting XML, JSON and other data structures and their derivatives and/or related technologies such as SOAP, WebSockets, REST etc.
 * Capabilities such as IoT, AI etc. are available as part of the platform. For IoT, protocols such as MQTT, BACnet, M-Bus, and Modbus are supported.
 * Easy integration with 3rd party systems.
 ## Training Documents  
