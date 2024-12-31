@@ -11,7 +11,7 @@ Each individual *logic* can act as a microservice by itself because it can be in
 There are myriad advantages of using SO Platform for application development.
 * RAD (Rapid Application Development) - The experience so far is great. There are quite complex applications developed using SO Platform with small development teams. These applications are developed for a variety of domains and are running successfully in production environments.  
 * Simplified database design - The built-in tools support easy definition of *data classes* that in turn maintains the respective table structures automatically.
-* A very rich set of data types are available beyond the standard data types provided in the database.
+* A very rich set of data types are available beyond the standard data types supported by standard databases.
 * Automatic version control - Each logic has its own versioning mechanism. Developers can see the full history of version changes and they have the option to roll back to any of the previous versions.
 * Easy built-in deployment pipeline.
 * All changes to the data are automatically traceable. No need for developers to maintain any history tracking logic.
