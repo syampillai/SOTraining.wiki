@@ -12,6 +12,11 @@ While you utter your sentences, you pause in between as if you are dictating to 
 * **delete** - Deletes the last word at the cursor position.
 * **next**, **next sentence** - Starts the next sentence. A full stop is inserted at the current position if needed.
 * **next para**, **next paragraph** - Starts the next paragraph. A full stop is inserted at the current position if needed.
+* **comma** - Inserts a comma at the cursor position.
+* **question**, **question mark** - Inserts a **?** at the cursor position.
+* **hash** - Inserts a **#** at the cursor position.
+* **ampersand** - Inserts a **&** and a space at the cursor position.
+* **percentage** - Inserts a **%** and a space at the cursor position.
 * **go right**, **go left**, **go start**, **go end** - Moves the cursor accordingly.
 
 If you don't want voice input while entering text in a specific field, you can click on the mic icon to turn off recording in that field. It can be turned on again by clicking it again.
