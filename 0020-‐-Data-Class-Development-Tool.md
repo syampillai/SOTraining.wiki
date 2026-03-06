@@ -92,7 +92,9 @@ large|Use multi-line editor for the text|Text
 lower|Convert to lowercase while inputting data|Text
 upper|Convert to uppercase while inputting data|Text
 camel|Convert to camel-case while inputting data|Text
-
+code|Convert to code (example part number of an inventory) when saved|Text
+encrypt|Encrypt the text when saved|Text
+secret|Encrypt the text when saved|Text
  
 ## Indices
 
