@@ -87,6 +87,12 @@ section|Start another section. The previous portion of the screen (fields above 
 section:New Section|Start another section and show "New Section" as its caption.|All
 section-end|Ends a section. A horizontal line will be drawn below this field to indicate the section separation.|All
 span:4\|section:Patient Details|Example of specifying more than one style tags|All
+height:60|Specifies the height of the section separator|All but applicable only when a section is specified.
+large|Use multi-line editor for the text|Text
+lower|Convert to lowercase while inputting data|Text
+upper|Convert to uppercase while inputting data|Text
+camel|Convert to camel-case while inputting data|Text
+
  
 ## Indices
 
