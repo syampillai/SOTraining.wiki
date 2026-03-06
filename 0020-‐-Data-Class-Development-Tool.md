@@ -12,6 +12,9 @@ Choice|Yes|One, Two, Three|List of allowed choices.
 Choices|Yes|One, Two, Three|List of allowed choices.
 Object|Yes|com.storedobject.core.Person|Name of the data class.
 Quantity|No|km|The default unit to be used. This is applicable to other quantity types too.
+Weight Rate|No|MT||
+Volume Rate|No|L||
+Area|No|m2||
 Distance|No|m||
 Count|No|DZ||
 Fractional Count|No|EC||
@@ -20,6 +23,10 @@ Percentage|No|ppm||
 Weight Rate|No|kg/h||
 Volume Rate|No|L/s||
 Angle|No|rad||
+Temperature|No|K||
+Pressure|No|psi||
+Speed|No|knots||
+Weight/Volume|lbs||
 
 
 
