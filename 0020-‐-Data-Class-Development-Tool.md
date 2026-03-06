@@ -56,7 +56,9 @@ Parameter | Explanation
 #### Data Types: Choice, Choices
 
 Typically, these types take a comma-separated list of values as their parameter. However, some variations are also supported.  
+
 Examples:
+
 Parameter | Explanation
 ---|---
 One, Two, Three|A typical list.
@@ -76,6 +78,15 @@ Some style tags support an optional parameter. For such case, the parameter can 
 Certain style tags are data-type specific and if you specify such style tags for other data-types, it will be ignored.  
 
 The following is a comprehensive list of all supported style tags.
+
+Style Tag / Example | Explanation | Applicable Data Types
+---|---|---
+span|Span the display to multiple columns. The number of columns depends on the configured number of columns of the form displayed on the screen.|All
+span:3|Span the display to 3 columns|All
+section|Start another section. The previous portion of the screen (fields above this field) will be separated by a horizontal line.|All
+section:New Section|Start another section and show "New Section" as its caption.|All
+section-end|Ends a section. A horizontal line will be drawn below this field to indicate the section separation.|All
+span:4\|section:Patient Details|Example of specifying more than one style tags|All
  
 ## Indices
 
