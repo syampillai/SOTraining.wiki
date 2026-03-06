@@ -5,10 +5,25 @@ When you run the **Data Class Development Tool**, you will see an editor screen 
 ## Data Class
 ## Attributes
 ### Parameters
-The parameter to be provided is dependent on the data type. The following table shows examples for various data types that accept parameters and a brief description. Some of the data types accepts more options and are described under further sections below.
-Data Type | Usage Example | Brief Description  
----|---|---
-Text|`E:com.storedobject.core.Person`|Data entry screen - edit entry by entry
+The parameter to be provided is dependent on the data type. The following table shows examples for various data types that accept parameters and a brief description. A parameter is mandatory for certain data types. Some of the data types accepts more options and are described under further sections below.
+Data Type | Mandatory | Example | Brief Description  
+---|---|---|---
+Choice|Yes|One, Two, Three|List of allowed choices.
+Choices|Yes|One, Two, Three|List of allowed choices.
+Object|Yes|com.storedobject.core.Person|Name of the data class.
+Quantity|No|km|The default unit to be used. This is applicable to other quantity types too.
+Distance|No|m||
+Count|No|DZ||
+Fractional Count|No|EC||
+Time Duration|No|min||
+Percentage|No|ppm||
+Weight Rate|No|kg/h||
+Volume Rate|No|L/s||
+Angle|No|rad||
+
+
+
+
 
 ### Display Styles
 ## Indices
