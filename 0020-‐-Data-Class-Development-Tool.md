@@ -10,7 +10,7 @@ Data Type | Mandatory | Example | Brief Description
 ---|---|---|---
 Integer|No|3|The maximum number of digits allowed. This is applicable to other numeric types too.
 Long|No|9||
-Double|No|8, 2|The first parameter is the width and the second parameter is the number of decimal digits.
+Double|No|8, 2|The first parameter is the total width including decimals if any and the second parameter is the number of decimal digits (applicable only to numeric types supporting fractions).
 Decimal Number|No|8, 2|
 Rate|No|9, 3||
 Choice|Yes|One, Two, Three|List of allowed choices.
@@ -31,7 +31,7 @@ Angle|No|rad||
 Temperature|No|K||
 Pressure|No|psi||
 Speed|No|knots||
-Weight/Volume|lbs||
+Weight/Volume|No|lbs||
 
 
 
