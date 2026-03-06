@@ -6,7 +6,7 @@ When you run the **Data Class Development Tool**, you will see an editor screen 
 ## Attributes
 ### Parameters
 The parameter to be provided is dependent on the data type. The following table shows examples for various data types that accept parameters and a brief description. A parameter is mandatory for certain data types. Some of the data types accepts more options and are described under further sections below.
-Data Type | Mandatory | Example | Brief Description  
+Data Type | Mandatory | Parameter Example | Brief Description  
 ---|---|---|---
 Integer|No|3|The maximum number of digits allowed. This is applicable to other numeric types too.
 Long|No|9||
@@ -32,8 +32,8 @@ Temperature|No|K||
 Pressure|No|psi||
 Speed|No|knots||
 Weight/Volume|No|lbs||
-
-
+Integer Serial|Yes|InvoiceNo|The name of the serial tag.|
+Long Serial|Yes|InvoiceNo|The name of the serial tag.|
 
 
 
