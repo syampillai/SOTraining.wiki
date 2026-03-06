@@ -53,6 +53,20 @@ Parameter | Explanation
 `com.storedobject.core.Person/any/2`|Example of multiple options.
 `com.storedobject.core.Person/cache`|Cache the Person instance so that it is not read from the database every time it is accessed.
 
+#### Data Types: Choice, Choices
+
+Typically, these types take a comma-separated list of values as their parameter. However, some variations are also supported.  
+Examples:
+Parameter | Explanation
+---|---
+One, Two, Three|A typical list.
+`com.mycompany.neem.hr.DesignationType.getTypeValues()`|Take the list of values from another class where such a list is already available. The method (in this example `getTypeValue()`) must be a static public method in that class.
+One \| Two \| Three|Instead of commas, you could use the vertical bar as a separator.
+One \| Two \| Three|Instead of commas, you could use the vertical bar as a separator.
+One, Two, Three \| Four, Five, Six \| Seven, Eight, Nine | Since vertical bar used as the separator, commas could exist as part of the list elements. 
+
+### Display Styles
+
 Display styles are style tag names to indicate that when the field values is displayed, it should be formatted in a certain way. In some cases, it is an indication of the type of field to be used.  
 
 If multiple style tags are required, they must be separated with a vertical bar characters ('|'). For example, "large|span:2" contains 2 style tags viz. "large", "span:2".  
