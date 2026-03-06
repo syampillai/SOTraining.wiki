@@ -102,6 +102,7 @@ camel|Convert to camel-case while inputting data|Text
 code|Convert to code (example part number of an inventory) when saved|Text
 encrypt|Encrypt the text when saved|Text
 secret|Encrypt the text when saved|Text
+strip|Strip the seconds, milliseconds and nanoseconds parts from the timestamp value|Timestamp 
  
 ## Indices
 
