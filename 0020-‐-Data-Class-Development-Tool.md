@@ -2,10 +2,15 @@
 The **Data Class Development Tool** is used to define **data classes**. In a development environment, it is typically available as a menu option named **"Data Class Development"**. The logic class behind it is `com.storedobject.ui.tools.TableDefinitionEditor`.  
 
 When you run the **Data Class Development Tool**, you will see an editor screen with 4 major sections viz. *Data Class*, *Attributes*, *Indices*, *Links*.  
+
 ## Data Class
+
 ## Attributes
+
 ### Parameters
+
 The parameter to be provided is dependent on the data type. The following table shows examples for various data types that accept parameters and a brief description. A parameter is mandatory for certain data types. Some of the data types accepts more options and are described under further sections below.
+
 Data Type | Mandatory | Parameter Example | Brief Description  
 ---|---|---|---
 Integer|No|3|The maximum number of digits allowed. This is applicable to other numeric types too.
@@ -34,8 +39,20 @@ Speed|No|knots||
 Weight/Volume|No|lbs||
 Integer Serial|Yes|InvoiceNo|The name of the serial tag.|
 Long Serial|Yes|InvoiceNo|The name of the serial tag.|
+### Parameter Options
+#### Data Type: Object
 
-### Display Styles
+Object data type takes a another data class name as its parameter. However, further options can be added to customize it. Options are added to the data class name after a slash ('/') character. If more than one option are added, they must be separated by a slash ('/') character and they may be specified in any order.  
+
+Examples:
+Parameter | Explanation
+---|---
+`com.storedobject.core.Person`|No additional options specified.
+`com.storedobject.core.Name/any`|Either the Name data class or any data class that is extended form it.
+`com.storedobject.core.Person/2`|Person data class having link type = 2
+`com.storedobject.core.Person/any/2`|Example of multiple options.
+`com.storedobject.core.Person/cache`|Cache the Person instance so that it is not read from the database every time it is accessed.
+
 Display styles are style tag names to indicate that when the field values is displayed, it should be formatted in a certain way. In some cases, it is an indication of the type of field to be used.  
 
 If multiple style tags are required, they must be separated with a vertical bar characters ('|'). For example, "large|span:2" contains 2 style tags viz. "large", "span:2".  
@@ -47,4 +64,5 @@ Certain style tags are data-type specific and if you specify such style tags for
 The following is a comprehensive list of all supported style tags.
  
 ## Indices
+
 ## Links
