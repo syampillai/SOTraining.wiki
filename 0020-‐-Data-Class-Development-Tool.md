@@ -15,7 +15,7 @@ Decimal Number|No|8, 2|
 Rate|No|9, 3||
 Choice|Yes|One, Two, Three|List of allowed choices.
 Choices|Yes|One, Two, Three|List of allowed choices.
-Object|Yes|com.storedobject.core.Person|Name of the data class.
+Object|Yes|`com.storedobject.core.Person`|Name of the data class.
 Quantity|No|km|The default unit to be used. This is applicable to other quantity types too.
 Weight Rate|No|MT||
 Volume Rate|No|L||
@@ -35,8 +35,16 @@ Weight/Volume|No|lbs||
 Integer Serial|Yes|InvoiceNo|The name of the serial tag.|
 Long Serial|Yes|InvoiceNo|The name of the serial tag.|
 
-
-
 ### Display Styles
+Display styles are style tag names to indicate that when the field values is displayed, it should be formatted in a certain way. In some cases, it is an indication of the type of field to be used.  
+
+If multiple style tags are required, they must be separated with a vertical bar characters ('|'). For example, "large|span:2" contains 2 style tags viz. "large", "span:2".  
+
+Some style tags support an optional parameter. For such case, the parameter can be specified after the tag separated by a colon character. Examples: "span:3", "section:New section".  
+
+Certain style tags are data-type specific and if you specify such style tags for other data-types, it will be ignored.  
+
+The following is a comprehensive list of all supported style tags.
+ 
 ## Indices
 ## Links
