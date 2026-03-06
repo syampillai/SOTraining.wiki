@@ -65,7 +65,7 @@ Examples:
 Parameter | Explanation
 ---|---
 One, Two, Three|A typical list.
-`com.mycompany.neem.hr.DesignationType.getTypeValues()`|Take the list of values from another class where such a list is already available. The method (in this example `getTypeValue()`) must be a static public method in that class.
+`com.mycompany.neem.hr.DesignationType.getTypeValues()`|Take the list of values from another class where such a list already exists. The method - in this example `getTypeValues()` - must be a static public method in that class returning `String[]`.
 One \| Two \| Three|Instead of commas, you could use the vertical bar as a separator.
 One \| Two \| Three|Instead of commas, you could use the vertical bar as a separator.
 One, Two, Three \| Four, Five, Six \| Seven, Eight, Nine | Since vertical bar used as the separator, commas could exist as part of the list elements. 
