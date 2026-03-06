@@ -8,6 +8,11 @@ When you run the **Data Class Development Tool**, you will see an editor screen 
 The parameter to be provided is dependent on the data type. The following table shows examples for various data types that accept parameters and a brief description. A parameter is mandatory for certain data types. Some of the data types accepts more options and are described under further sections below.
 Data Type | Mandatory | Example | Brief Description  
 ---|---|---|---
+Integer|No|3|The maximum number of digits allowed. This is applicable to other numeric types too.
+Long|No|9||
+Double|No|8, 2|The first parameter is the width and the second parameter is the number of decimal digits.
+Decimal Number|No|8, 2|
+Rate|No|9, 3||
 Choice|Yes|One, Two, Three|List of allowed choices.
 Choices|Yes|One, Two, Three|List of allowed choices.
 Object|Yes|com.storedobject.core.Person|Name of the data class.
