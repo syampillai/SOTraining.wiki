@@ -8,7 +8,11 @@ When you run the **Data Class Development Tool**, you will see an editor screen 
 
 ## Data Class
 
+The main details including its name, parent class along with other details can be input in this section. Other than the class name, all other details can be ignored in most cases and an appropriate default value will be set tool.
+
 ## Attributes
+
+Each attribute of the data class is specified in this section. Each attribute should have a name and data-type as minimum details. Some data-types require certain mandatory parameters.
 
 ### Parameters
 
@@ -101,4 +105,8 @@ secret|Encrypt the text when saved|Text
  
 ## Indices
 
+Indices are defined in this section.
+
 ## Links
+
+Links are definef in this section.
