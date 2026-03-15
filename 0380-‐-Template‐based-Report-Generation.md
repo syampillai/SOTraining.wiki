@@ -20,3 +20,13 @@ _The total amount is `${TotalAmount}`._
 
 So, we have defined a variable called `TotalAmount`. When this template is processed by the platform, it will check your logic to determine the actually value for that variable. In your logic, you can decide the value to be used for substituting every variable in the template.
 
+The of the variable should be a Java language compliant variable name but the it can start with a capital letter rather than a small letter to look more human readable. The name should be put within a pair of curly brackets prefixed with a dollar ('$') symbol as shown in the example above. 
+
+## Report Logic
+The report logic is written mostly by extending the class [`com.storedobject.office.ODTReport`](https://storedobject.com/api/com/storedobject/office/ODTReport.html). There are different ways of specifying the associated template. The template file must be available when the report is processed. So, it must have been uploaded and saved as part of some other **data-class**.
+
+When the template is processed, the platform looks for values for the variables in the report logic. If you define a `getter` for the variable, it will be invoked to get the value.
+
+For example, for the variable `${TotalAmount}`, it will look for a method named `getTotalAmount()`. The return value of such a method can be of any type.
+
+If the platform doesn't find such a method, it checks if it provides a simple `get` method that takes a `String` parameter. If found, it will be invoked as `get("TotalAmount")`.
