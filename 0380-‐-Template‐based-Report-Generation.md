@@ -25,8 +25,11 @@ The of the variable should be a Java language compliant variable name but the it
 ## Report Logic
 The report logic is written mostly by extending the class [`com.storedobject.office.ODTReport`](https://storedobject.com/api/com/storedobject/office/ODTReport.html). There are different ways of specifying the associated template. The template file must be available when the report is processed. So, it must have been uploaded and saved as part of some other **data-class**.
 
-When the template is processed, the platform looks for values for the variables in the report logic. If you define a `getter` for the variable, it will be invoked to get the value.
+When the template is processed, the platform looks for values for the variables in the report logic. If you define a `fill` method for the variable, it will be invoked to get the value.
 
-For example, for the variable `${TotalAmount}`, it will look for a method named `getTotalAmount()`. The return value of such a method can be of any type.
+For example, for the variable `${TotalAmount}`, it will look for a method named `fillTotalAmount()`. The return value of such a method can be of any type other than `void`.
 
-If the platform doesn't find such a method, it checks if it provides a simple `get` method that takes a `String` parameter. If found, it will be invoked as `get("TotalAmount")`.
+If the platform doesn't find such a method, it checks if it provides a simple `fill` method that takes a `String` parameter. If found, it will be invoked as `fill("TotalAmount")`.
+
+## Tables in Templates
+A template may contain tables. 
