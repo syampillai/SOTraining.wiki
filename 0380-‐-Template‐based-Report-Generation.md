@@ -6,7 +6,7 @@ Template-based report generation is used to generate highly customized short rep
 ## Template
 A report format is defined using an ODT file and it can be created using any open-source applications such as [LibreOffice](https://www.libreoffice.org/) or [OpenOffice](https://www.openoffice.org/). You customers can dictate the exact format in which they want the output by providing an ODT file. Some customers may already have their format as a Microsoft Word document and in that case, you could get the ODT version by loading that into one of the open-source Office packages and saving it in ODT format.
 
-Inside the template file, you can define **"template variables"** by providing a **variable name** for each piece of data you want to programmatic ally insert.
+Inside the template file, you can define **"template variables"** by providing a **variable name** for each piece of data you want to programmatically insert.
 
 For example:
 
