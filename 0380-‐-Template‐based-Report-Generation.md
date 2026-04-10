@@ -29,9 +29,9 @@ The *report logic* is an instance of the [`Filler`](https://storedobject.com/api
 
 There are different ways of specifying the associated template. The template file must be available when the report is processed. So, it must have been uploaded and saved as part of some other **data-class**.
 
-When the template is processed for generating the output, the platform evaluates each of the variables defined in the template by invoking the method [`evaluate`]() of the *report logic*. If you define a `fill` method for the variable, it will be invoked to get the value.
+When the template is processed for generating the output, the platform evaluates each of the variables defined in the template by invoking the method [`evaluate`](https://storedobject.com/api/com/storedobject/office/Filler.html#evaluate(java.lang.Object,java.lang.String)) of the *report logic*. The default implementation looks for a `get...` method to obtain the value. However, you can override it to return a custom value as per your logic. The `evaluate` method is called with 2 parameters (Note: there is another [`evaluate`](https://storedobject.com/api/com/storedobject/office/Filler.html#evaluate(com.storedobject.office.ODT.Element,java.lang.String)) method and it is discussed later). The fist parameter typically the *Reporting Object* (we will discuss other cases later) and the second object is the *variable name*.
 
-For example, for the variable `${TotalAmount}`, it will look for a method named `fillTotalAmount()`. The return value of such a method can be of any type other than `void`.
+For example, for the variable `${TotalAmount}`, it will look for a method named `getTotalAmount()`. The return value of such a method can be of any type other than `void`.
 
 If the platform doesn't find such a method, it checks if it provides a simple `fill` method that takes a `String` parameter. If found, it will be invoked as `fill("TotalAmount")`.
 
