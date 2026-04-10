@@ -31,9 +31,10 @@ There are different ways of specifying the associated template. The template fil
 
 When the template is processed for generating the output, the platform evaluates each of the variables defined in the template by invoking the method [`evaluate`](https://storedobject.com/api/com/storedobject/office/Filler.html#evaluate(java.lang.Object,java.lang.String)) of the *report logic*. The default implementation looks for a `get...` method to obtain the value. However, you can override it to return a custom value as per your logic. The `evaluate` method is called with 2 parameters (Note: there is another [`evaluate`](https://storedobject.com/api/com/storedobject/office/Filler.html#evaluate(com.storedobject.office.ODT.Element,java.lang.String)) method and it is discussed later). The fist parameter typically the *Reporting Object* (we will discuss other cases later) and the second object is the *variable name*.
 
-For example, for the variable `${TotalAmount}`, it will look for a method named `getTotalAmount()`. The return value of such a method can be of any type other than `void`.
+For example, for the variable `${TotalAmount}`, it will look for a method named `getTotalAmount()`. The return value of such a method can be of any type other than `void`. Generally, you don't have to format the value returned by such method and the platform knows how to format them to generate a human-friendly output. However, if you want any custom-formatting, you can handle that in your logic.
 
-If the platform doesn't find such a method, it checks if it provides a simple `fill` method that takes a `String` parameter. If found, it will be invoked as `fill("TotalAmount")`.
+### Dot Notations in Variable Names
+You know that the platform support *Dot* notations when accessing information via *data class* attributes. The same mechanism can be utilized when using variable names. For example, if the *Reporting Object* is an instance of the [`SystemUser`](https://storedobject.com/api/com/storedobject/core/SystemUser.html) class, the following variables are possible: `${Login}`, `${Person.FirstName}`, `${Person.DateOfBirth}`, `${Person.Age}` etc.
 
 ## Tables in Templates
 A template may contain tables. 
