@@ -37,4 +37,6 @@ For example, for the variable `${TotalAmount}`, it will look for a method named 
 You know that the platform support *Dot* notations when accessing information via *data class* attributes. The same mechanism can be utilized when using variable names. For example, if the *Reporting Object* is an instance of the [`SystemUser`](https://storedobject.com/api/com/storedobject/core/SystemUser.html) class, the following variables are possible: `${Login}`, `${Person.FirstName}`, `${Person.DateOfBirth}`, `${Person.Age}` etc.
 
 ## Tables in Templates
-A template may contain tables. 
+A template may contain *tables*. When you use *variable names* in *tables*, they can be treated differently when generating the output. A *table* can contain one or more *rows* and each *row* can contain one or more *cells*. Your variables appear within some *cells*, within certain *rows* of the *table*.
+
+If you don't want to do any special processing of *variables* within the *table*, you don't have to do anything further in your logic. The *table* will appear as such with all the *variables* evaluated and substituted with their values via the [`evaluate`](https://storedobject.com/api/com/storedobject/office/Filler.html#evaluate(java.lang.Object,java.lang.String)) method as described in the previous section.
