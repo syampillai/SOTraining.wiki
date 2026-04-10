@@ -3,7 +3,7 @@
 
 Template-based report generation is used to generate highly customized short reports as per specific customer needs. A typical example is an **invoice** generated as per the format provided by a customer. Normally, one can not write generic code for each of the customers of the same application. However, in **SO Platform**, this is possible and that is where you can use the Template-based Reporting feature of the platform.
 
-Even though this feature can be used to generate any sort of reports, we will lokk at the most frequent use-case you come across. As mentioned above, you may want print an invoice. That means, you have an an instance of a [StoredObject](https://storedobject.com/api/com/storedobject/core/StoredObject.html), in this case an **Invoice**. Let us call this object instance the *Reporting Object*.
+Even though this feature can be used to generate any sort of reports, we will look at the most frequent use-case you come across. As mentioned above, you may want print an invoice. That means, you have an an instance of a [StoredObject](https://storedobject.com/api/com/storedobject/core/StoredObject.html), in this case an **Invoice**. Let us call this object instance the *Reporting Object*.
 
 ## Template
 A report format is defined using an ODT file and it can be created using any open-source applications such as [LibreOffice](https://www.libreoffice.org/) or [OpenOffice](https://www.openoffice.org/). You customers can dictate the exact format in which they want the output by providing an ODT file. Some customers may already have their format as a Microsoft Word document and in that case, you could get the ODT version by loading that into one of the open-source Office packages and saving it in ODT format.
