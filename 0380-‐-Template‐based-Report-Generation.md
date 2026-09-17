@@ -44,3 +44,8 @@ If you don't want to do any special processing of *variables* within the *table*
 A specific use-case of a *table* is to produce output from a specific *link* of the *Reporting Object*. In the *Invoice* example described earlier, you may want a *table* with all the line-items of the *invoice*. Let's assume that the *Invoice* data-class is `com.mycompany.neem.sales.Invoice` and the line-items data-class (a [`Detail`](https://storedobject.com/api/com/storedobject/core/Detail.html) class of `com.mycompany.neem.sales.Invoice`) is `com.mycompany.neem.sales.InvoiceDetail`. To generate *rows* as per the data of the `com.mycompany.neem.sales.InvoiceDetail`, you just have to specify the *table's* name as `L:com.mycompany.neem.sales.InvoiceDetail` (the prefix `L:` stands for the link).
 
 The *table* should be created with zero or more headers and a *row* for the data as the last *row*. The *last row* will be automatically replicated for each *link object*. Also, the same [`evaluate`](https://storedobject.com/api/com/storedobject/office/Filler.html#evaluate(java.lang.Object,java.lang.String)) method is invoked to determine the values of the *variables* within the *data row*. However, the instead of the *Reporting Object*, it will be called with the *Link Object*.
+
+Sometimes, you may want to set the *Reporting Object* of the table to be changed to some other related object of the currently reporting object. There are 3 options available for that.
+* Use "A:attribute" to set the attribute value of the currently reporting object.
+* Use "M: master class name" to set the master of the currently reporting object.
+* Use "A:L:" to set the first link of the currently reporting object.
