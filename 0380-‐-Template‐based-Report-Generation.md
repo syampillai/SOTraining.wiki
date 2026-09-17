@@ -47,5 +47,5 @@ The *table* should be created with zero or more headers and a *row* for the data
 
 Sometimes, you may want to set the *Reporting Object* of the table to be changed to some other related object of the currently reporting object. There are 3 options available for that.
 * Use "A:attribute" to set the attribute value of the currently reporting object.
-* Use "M: master class name" to set the master of the currently reporting object.
-* Use "A:L: link details" to set the first link of the currently reporting object.
+* Use "M:master class name" to set the master of the currently reporting object.
+* Use "A:L:link details" to set the first link of the currently reporting object.
