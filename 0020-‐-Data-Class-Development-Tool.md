@@ -110,4 +110,4 @@ Indices are defined in this section.
 
 ## Links
 
-Links are definef in this section.
+Links are defined in this section.
